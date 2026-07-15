@@ -1,0 +1,41 @@
+[
+    {
+        "id": "A001",
+        "password": "admin123",
+        "role": "admin",
+        "token": "TOKEN-120430",
+        "username": "admin"
+    },
+    {
+        "aktif": true,
+        "id": "USR-1041",
+        "password": "test123",
+        "role": "kasir",
+        "token": "TOKEN-121573",
+        "username": "test"
+    },
+    {
+        "aktif": true,
+        "id": "USR-1041",
+        "password": "gacor123",
+        "role": "kasir",
+        "token": "TOKEN-122007",
+        "username": "gacorkang"
+    },
+    {
+        "aktif": true,
+        "id": "USR-6383",
+        "password": "admin123",
+        "role": "kasir",
+        "token": "",
+        "username": "Admin"
+    },
+    {
+        "aktif": true,
+        "id": "USR-6383",
+        "password": "123",
+        "role": "kasir",
+        "token": "TOKEN-951230",
+        "username": "awjan"
+    }
+]

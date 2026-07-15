@@ -1,0 +1,56 @@
+[
+    {
+        "aksi": "LOGIN",
+        "keterangan": "Berhasil masuk dengan peran: admin",
+        "pengguna": "admin",
+        "waktu": "2026-06-17 21:42:20"
+    },
+    {
+        "aksi": "TAMBAH BARANG",
+        "keterangan": "Kode: 123",
+        "pengguna": "admin",
+        "waktu": "2026-06-17 21:43:20"
+    },
+    {
+        "aksi": "REGISTER",
+        "keterangan": "Akun baru dibuat secara mandiri",
+        "pengguna": "test",
+        "waktu": "2026-06-17 21:47:55"
+    },
+    {
+        "aksi": "LOGIN",
+        "keterangan": "Berhasil masuk | Peran: kasir",
+        "pengguna": "test",
+        "waktu": "2026-06-17 21:48:10"
+    },
+    {
+        "aksi": "REGISTER",
+        "keterangan": "Akun baru dibuat secara mandiri",
+        "pengguna": "gacorkang",
+        "waktu": "2026-06-17 21:49:59"
+    },
+    {
+        "aksi": "LOGIN",
+        "keterangan": "Berhasil masuk | Peran: kasir",
+        "pengguna": "gacorkang",
+        "waktu": "2026-06-17 21:50:23"
+    },
+    {
+        "aksi": "REGISTER",
+        "keterangan": "Akun baru dibuat secara mandiri",
+        "pengguna": "Admin",
+        "waktu": "2026-06-21 19:47:51"
+    },
+    {
+        "aksi": "REGISTER",
+        "keterangan": "Akun baru dibuat secara mandiri",
+        "pengguna": "awjan",
+        "waktu": "2026-07-14 20:34:09"
+    },
+    {
+        "aksi": "LOGIN",
+        "keterangan": "Berhasil masuk | Peran: kasir",
+        "pengguna": "awjan",
+        "waktu": "2026-07-14 20:34:14"
+    }
+]
